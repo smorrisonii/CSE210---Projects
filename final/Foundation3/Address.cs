@@ -9,9 +9,9 @@ public class Address
     private string _street;
     private string _city;
     private string _state;
-    
+
     // ------------------------------------
-    // Define methods variables.
+    // Define methods.
     // ------------------------------------
 
     public Address(
